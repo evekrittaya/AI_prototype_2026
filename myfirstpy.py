@@ -6,9 +6,9 @@ def parse_input():
 
     parser.add_argument(
         '--round' ,
-        type=parse_input
+        type=int,
         required=True,
-        help='number of round for the program to run'
+        help='number of rounds for the program to run'
     )
 
     args = parser.parse_args()
