@@ -1,7 +1,4 @@
-from flask import Flask,  flash, redirect, request, render_template, make_response, url_for
-import json
-import sys 
-
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
@@ -14,5 +11,10 @@ def helloKKU():
     return """<h1>AI Prototype</h1> <h2>Department of Statistics, Khon Kaen University</h2>"""
 
 
-if __name__ == "__main__":   # run code 
-    app.run(host='0.0.0.0',debug=True,port=5001) #host='0.0.0.0' = run on internet ,port=5001 (port บน server เหมือนประตู) / localhost รันบนเครื่องเรายังไม่ใช่ internet
+@app.route("/KrittayaCV", strict_slashes=False)
+def KrittayaCV():
+    return render_template("KrittayaCV.html")
+
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5001)
