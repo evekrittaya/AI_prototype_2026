@@ -22,7 +22,7 @@ def web_service_API_GET():
     print(f'the input message from GET is {msg} from {name}.')
     return f'{msg} from {name} received !'
 
-@app.route('/recieve_post',methods=['POST']) 
+@app.route('/receive_post',methods=['POST']) 
 def web_service_API_POST():
 
     payload = request.data.decode("utf-8")
