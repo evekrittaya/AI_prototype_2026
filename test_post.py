@@ -15,7 +15,7 @@ def parse_input():
     return args
 
 if __name__ == "__main__":
-    url = parse_input().address
+    url = parse_input()
 
     myobj = {
             'name':'Krittaya',
