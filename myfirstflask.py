@@ -15,6 +15,13 @@ def helloKKU():
 def KrittayaCV():
     return render_template("KrittayaCV.html")
 
+@app.route('/receive_get', methods=['GET'])
+def web_service_API_GET():
+    msg = request.args.get('msg')
+    name = request.args.get('name')
+    print(f'the input message from GET is {msg} from {name}.')
+    return f'{msg} from {name} received !'
+
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5001)
