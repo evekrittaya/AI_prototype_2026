@@ -2,7 +2,6 @@ import requests
 import json
 import argparse
 
-
 def parse_input():
     parser = argparse.ArgumentParser()
 
@@ -15,15 +14,14 @@ def parse_input():
     args = parser.parse_args()
     return args
 
-
-if __name__ == "__main__":
-    url = parse_input()
+if name == "main":
+    url = parse_input().address
 
     myobj = {
-        'name': 'Krittaya',
-        'program': 'sids'
-    }
+            'name':'Krittaya',
+            'program' : 'sids'
+        }
 
-    x = requests.post(url, data=json.dumps(myobj))
+    x = requests.post(url, data = json.dumps(myobj))
     output = json.loads(x.text)
     print(output['y'])
